@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "primereact/resources/primereact.min.css";
+@import "primeicons/primeicons.css";
+@import "primereact/resources/themes/lara-light-blue/theme.css";
+
+/* ===== CUSTOM STYLES FOR TABLE, CHECKBOX, AND PAGINATOR ===== */
+
+/* Remove the unwanted tick/caret appearing below checkboxes */
+.no-extra-checkbox-tick .p-checkbox-icon:after {
+  display: none !important;
+}
+
+/* ✅ Round all PrimeReact checkboxes (modern look) */
+.p-checkbox-box {
+  border-radius: 6px !important; /* rounded square style */
+  width: 18px;
+  height: 18px;
+}
+
+/* Optional: for circular checkboxes, uncomment below line */
+/* .p-checkbox-box { border-radius: 50% !important; } */
+
+/* Keep tick icon neat and centered */
+.p-checkbox-icon {
+  font-size: 12px !important;
+}
+
+/* ✅ Center paginator below table */
+.p-paginator {
+  display: flex;
+  justify-content: center !important;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+/* Smooth rounded pagination buttons */
+.p-paginator .p-paginator-pages button {
+  border-radius: 6px;
+  margin: 0 2px;
+}
+
+/* Highlight active page (clean blue style) */
+.p-paginator .p-paginator-pages .p-highlight {
+  background-color: #3b82f6 !important; /* blue-500 */
+  color: white !important;
+  border-color: #3b82f6 !important;
+}
+
+/* Hover effect for inactive pages */
+.p-paginator .p-paginator-pages button:not(.p-highlight):hover {
+  background-color: #e5e7eb !important; /* gray-200 */
+}
+
+/* Optional: refine overall spacing around paginator */
+.p-paginator .p-paginator-pages {
+  gap: 4px;
+}
